@@ -13,8 +13,8 @@
             modrinth-app
             wineWow64Packages.full
             winetricks
-        ];
-
-        
+            sauerbraten
+            mindustry
+        ];  
     };
 }

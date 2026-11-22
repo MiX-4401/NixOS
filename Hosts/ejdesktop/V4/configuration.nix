@@ -27,8 +27,8 @@
         pkgs.microcode-amd   # AMD CPU security patches
         pkgs.mdadm           # Raid support
         pkgs.btrfs-progs     # Btrfs support
-        # libXrender #unsure what this is for
-        # faugus-launcher   # Would like to investigate and try this instead of bottles via flatpak
+        # pkgs.libXrender #unsure what this is for
+        # pkgs.faugus-launcher   # Would like to investigate and try this instead of bottles via flatpak
     
         # Unstable packages
         (pkgsUnstable.bottles.override { removeWarningPopup = true; })

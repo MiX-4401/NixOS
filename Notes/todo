@@ -6,6 +6,7 @@ TODO: Master key USB
  > Password login as 2FA [done]
  > Sudo login as 2FA [done]
 TODO: BTRFS filesystem
+TODO: change naming for input pkgs and pkgs-unstable to pkgs-stable and pkgs-unstable and make this reflect throughout the rest of the configs
 
 BUG:
 FIXME: ejdesktop host virtulisation not seemlessly returning back to Linux
@@ -19,11 +20,10 @@ NixOS Agenix: Better secret management
 NixOS Borg: Timeshift equivilent - should be better on storage (https://nixos.org/manual/nixos/stable/#module-borgbase)
 BTRFS filesystem
 ISOify NixOS with nix-generators
-bottles for gaming
 
 security 
 
-* systemd global attibutes to set
+* systemd global attibutes to set - This is a ridiciclous task to setup, however I have built the bones to allow this to happen
 umask = 777
 privateTmp = true
 privateUsers = true

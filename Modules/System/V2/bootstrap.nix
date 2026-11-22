@@ -98,6 +98,7 @@
         dosfstools      # DOS file system libraries
         ntfs3g          # DOS file system libraries
         zip             # .zip tools
+        unzip           # .zip unzip tools
         zstd            # .zstd tools
         gnutar          # .tar tools
     ];
