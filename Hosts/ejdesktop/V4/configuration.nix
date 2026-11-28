@@ -32,6 +32,7 @@
     
         # Unstable packages
         (pkgsUnstable.bottles.override { removeWarningPopup = true; })
+        pkgsUnstable.vesktop
     ];
 
     boot.kernelPackages = pkgs.linuxPackages_zen;
