@@ -33,6 +33,7 @@
         # Unstable packages
         (pkgsUnstable.bottles.override { removeWarningPopup = true; })
         pkgsUnstable.vesktop
+        # pkgs.vencord
     ];
 
     boot.kernelPackages = pkgs.linuxPackages_zen;

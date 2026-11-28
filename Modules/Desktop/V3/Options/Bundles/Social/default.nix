@@ -9,6 +9,7 @@
 
     config = lib.mkIf config.desktop.bundles.social.enable {
         home.packages = with pkgs; [
+            # discord
             discord
             spotify        
         ];
