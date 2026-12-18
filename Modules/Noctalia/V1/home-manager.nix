@@ -6,9 +6,13 @@
         useGlobalPkgs = true;
         useUserPackages = true;
         # extraSpecialArgs = { inherit inputs username wallpaper; };
+       
         users.${username} = {
+            home.username = "${username}";
+            home.homeDirectory = "/home/${username}";
+            home.stateVersion = "26.05";
             imports = [
-                inputs.noctalia.homeModules.defaults
+                inputs.noctalia.homeModules.default
             ];
 
             programs.noctalia.enable = true;
@@ -16,10 +20,8 @@
                 theme.mode = "dark";
                 theme.source = "bultin";
                 builtin = "Catppuccin";
-            };
-            programs.noctalia.wallpaper = {
-                enable = true;
-                default.path = "./Wallpapers/halo04.jpg";
+                wallpaper.enable = true;
+                wallpaper.default.path = "./Wallpapers/halo04.jpg";
             };
 
             wayland.windowManager.hyprland = {
