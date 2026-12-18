@@ -13,7 +13,7 @@
 
         # Noctalia contains: Premade desktop environment
         noctalia.url = "github:noctalia-dev/noctalia";
-        inputs.nixpkgs.follows = "nixpkgs";
+        noctalia.inputs.nixpkgs.follows = "nixpkgs";
 
         noctalia-plugins = {
             url = "github:noctalia-dev/official-plugins";
