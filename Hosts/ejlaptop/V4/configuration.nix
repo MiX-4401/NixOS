@@ -4,8 +4,8 @@
     imports = [
         
         # Bootstrap imports
-        ../../../Modules/System/V2/bootstrap.nix    # Import of the systems environment configurations
-        ../../../Modules/Desktop/V3/bootstrap.nix   # Import of the desktop environment configurations
+        ../../../Modules/System/V3/bootstrap.nix    # Import of the systems environment configurations
+        ../../../Modules/Noctalia/V1/bootstrap.nix   # Import of the desktop environment configurations
         ./CoreConfigs/system.nix
         ./CoreConfigs/desktop.nix
         
