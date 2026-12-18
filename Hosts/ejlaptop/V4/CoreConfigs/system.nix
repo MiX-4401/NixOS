@@ -18,7 +18,7 @@
     config.core.system.nix.allowUnfreeSoftware = true;
     
     # core.system.misc options
-    # config.core.system.misc.wallpaper.filename = "rainworld12.png";
+    config.core.system.misc.wallpaper.filename = "rainworld12.png";
     config.core.system.misc.gaming.enable = false;
 
     # core.system.nixos options
