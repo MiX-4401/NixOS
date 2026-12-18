@@ -22,12 +22,13 @@
         home.stateVersion = "26.05";
         imports = [
             ./Options/moduleBundle.nix
+            {
+                # Copy wallpaper pictures to ~/Pictures/Wallpapers
+                home.file."Pictures/Wallpapers/" = {
+                    source = ./Wallpapers;
+                    recursive = true;
+                };
+            }
         ];
-
-        # Copy wallpaper pictures to ~/Pictures/Wallpapers
-        home.file."/Pictures/Wallpapers/" = {
-            source = ./Wallpapers;
-            recursive = true;
-        };
     };
 }
