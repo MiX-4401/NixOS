@@ -20,7 +20,7 @@
 
     ############################
     ## Host specific drop-ins ##
-############################
+    ############################
     environment.systemPackages = [
       
         # Stable packages
