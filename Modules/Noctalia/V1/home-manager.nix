@@ -1,40 +1,33 @@
-{ username, inputs, pkgs, pkgs-updated, wallpaper, ... }:
+{ inputs, config, lib, pkgs, username, ... }: 
 
 {
-    imports = [ inputs.home-manager.nixosModules.home-manager ];
-    home-manager = {
-        useGlobalPkgs = true;
-        useUserPackages = true;
-        # extraSpecialArgs = { inherit inputs username wallpaper; };
+
+    # Import HomeManager libraries
+    imports = [
+        inputs.home-manager.nixosModules.home-manager
+        ./Options/moduleBridge.nix
+    ];
+
+    home-manager.useGlobalPkgs = true;
+    home-manager.useUserPackages = true;
+    home-manager.extraSpecialArgs = { 
+        inherit inputs; 
+        inherit username;
+        wallpaper = config.core.system.misc.wallpaper.filename;   # Passthrough toplevel value of the wallpaper filename to home-manager's scope as a new variable
+    };
        
-        users.${username} = {
-            home.username = "${username}";
-            home.homeDirectory = "/home/${username}";
-            home.stateVersion = "26.05";
-            imports = [
-                inputs.noctalia.homeModules.default
-            ];
+    home.users.${username} = {
+        home.username = "${username}";
+        home.homeDirectory = "/home/${username}";
+        home.stateVersion = "26.05";
+        imports = [
+            ./Options/moduleBundle.nix
+        ];
 
-            programs.noctalia.enable = true;
-            programs.noctalia.settings = {
-                theme.mode = "dark";
-                theme.source = "bultin";
-                builtin = "Catppuccin";
-                wallpaper.enable = true;
-                wallpaper.default.path = "./Wallpapers/halo04.jpg";
-            };
-
-            wayland.windowManager.hyprland = {
-                enable = true;
-                configType = "lua";
-
-                # Import hyprland configs
-                extraConfig = ''
-                    hl.on("hyprland.start", function()
-                        hl.exec_cmd("noctalia")
-                    end)
-                '';
-            };
+        # Copy wallpaper pictures to ~/Pictures/Wallpapers
+        home.file."/Pictures/Wallpapers/" = {
+            source = ./Wallpapers;
+            recursive = true;
         };
     };
 }
