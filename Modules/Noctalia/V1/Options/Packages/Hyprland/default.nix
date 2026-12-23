@@ -70,15 +70,15 @@
                     touchpad.scroll_factor = config.desktop.packages.hyprland.scrollFactor;
                 };
 
-                # Decoration settings
-                config.general.col.active_border = lib.mkForce {
-                    colors = [ "rgb(${config.stylix.base16Scheme.base03})" "rgb(${config.stylix.base16Scheme.base0B})" ];
-                    angle = 45;
-                };
-                config.general.col.inactive_border = lib.mkForce {
-                    colors = [ "rgb(${config.stylix.base16Scheme.base01})" "rgb(${config.stylix.base16Scheme.base02})" ];
-                    angle = 45;
-                };
+                # # Decoration settings
+                # config.general.col.active_border = lib.mkForce {
+                #     colors = [ "rgb(${config.stylix.base16Scheme.base03})" "rgb(${config.stylix.base16Scheme.base0B})" ];
+                #     angle = 45;
+                # };
+                # config.general.col.inactive_border = lib.mkForce {
+                #     colors = [ "rgb(${config.stylix.base16Scheme.base01})" "rgb(${config.stylix.base16Scheme.base02})" ];
+                #     angle = 45;
+                # };
             };
         };
     };

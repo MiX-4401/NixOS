@@ -84,7 +84,7 @@
 
     # System packages
     environment.systemPackages = with pkgs; [
-        ly              # TUI Display manager 
+        # ly              # TUI Display manager 
         nethogs         # Network interface usage monitor 
         ncdu            # Filesystem size viewer (like WizTree)
         brightnessctl   # Screen brightness controls 

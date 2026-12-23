@@ -1,3 +1,6 @@
+TODO: Move to Noctalia
+TODO: Look into Bubble wrap with Noctalia setting launch_apps_custom_command (https://docs.noctalia.dev/noctalia/v5.8.0/configuration/general/)
+TODO: Harden Noctalia with [storage] shell settings (https://docs.noctalia.dev/noctalia/v5.8.0/configuration/general/)
 TODO: Diskos disk partitioning w/ LUKs encryption
 TODO: Git hardening
 TODO: Master key USB
@@ -6,7 +9,6 @@ TODO: Master key USB
  > Password login as 2FA [done]
  > Sudo login as 2FA [done]
 TODO: BTRFS filesystem
-TODO: change naming for input pkgs and pkgs-unstable to pkgs-stable and pkgs-unstable and make this reflect throughout the rest of the configs
 
 BUG:
 FIXME: ejdesktop host virtulisation not seemlessly returning back to Linux
