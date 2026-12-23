@@ -9,8 +9,14 @@
 
     config = lib.mkIf config.desktop.bundles.social.enable {
         home.packages = with pkgs; [
+            # discord
             discord
             spotify        
         ];
+
+        wayland.windowManager.hyprland.systemd = {
+            enable = true;
+            variables = [ "--all" ];
+        };
     };
 }

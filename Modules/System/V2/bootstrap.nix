@@ -14,13 +14,12 @@
     nix.settings.experimental-features = [ "nix-command" "flakes" ];
 
     environment.pathsToLink = [ "/share/applications" "/share/xdg-desktop-portal" ];
-    # xdg.portal = {
-    #     enable = true;
-    #     extraPortals = with pkgs; [
-    #         xdg-desktop-portal-hyprland
-    #         xdg-desktop-portal-gtk
-    #     ];
-    # };
+    xdg.portal = {
+        enable = true;
+        extraPortals = with pkgs; [
+            xdg-desktop-portal-hyprland
+        ];
+    };
 
     # Umask
     environment.extraInit = "umask 0077";
@@ -46,11 +45,6 @@
 
     networking.networkmanager = { # Networkmanager for Wifi
         enable = true;
-    };
-
-    systemd.network = { # Systemd network for static configurations (ethernet)
-        enable = true;
-        wait-online.enable = false; # Stop conflicts between nm and systemdnetwork
     };
 
     # Set umask
@@ -98,6 +92,7 @@
         dosfstools      # DOS file system libraries
         ntfs3g          # DOS file system libraries
         zip             # .zip tools
+        unzip           # .zip unzip tools
         zstd            # .zstd tools
         gnutar          # .tar tools
     ];

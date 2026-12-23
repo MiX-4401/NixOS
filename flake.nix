@@ -10,6 +10,15 @@
         # NixOS nixpkgs contains: Software packages, helper libraries
         nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.05";
         nixpkgs-unstable.url = "github:NixOS/nixpkgs/nixos-unstable";
+
+        # Noctalia contains: Premade desktop environment
+        noctalia.url = "github:noctalia-dev/noctalia";
+        noctalia.inputs.nixpkgs.follows = "nixpkgs";
+
+        noctalia-plugins = {
+            url = "github:noctalia-dev/official-plugins";
+            flake = false;
+        };
     
         # Diskio contains: Helper libraries for declarative disk management
         disko.url = "github:nix-community/disko";
@@ -44,7 +53,7 @@
         };
     };
 
-    outputs = inputs@{ self, nixpkgs, home-manager, disko, flatpaks, ... }:
+    outputs = inputs@{ self, nixpkgs, home-manager, disko, noctalia, flatpaks, ... }:
     let
         # Import my custom lib functions
         system = "x86_64-linux";
@@ -74,7 +83,7 @@
             hostname = "ejlaptop";
             username = "ejradford";
             system = system;
-            modules = [ ./Hosts/ejlaptop/V3/configuration.nix disko.nixosModules.disko ];
+            modules = [ ./Hosts/ejlaptop/V4/configuration.nix ];
             specialArgs = { };
         };
 
