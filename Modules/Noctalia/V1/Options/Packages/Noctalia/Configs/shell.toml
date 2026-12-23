@@ -23,6 +23,6 @@ ui_scale      = 1.0             # UI scale
 font_scale    = 1.0             # Font scale
 high_contrast = false           # Screen contrast
 
-[storage]   # Clipboard history, notification history and the calendar event cache are encrypted with keys derived from one master key.
-key_source = "secret-service" # Use org.freedesktop.secrets as the secret management service
-key_file   = ""               # Set path as keyfile (absolute path, file mode only - "" is the default value)
+# [storage]   # Clipboard history, notification history and the calendar event cache are encrypted with keys derived from one master key.
+# key_source = "secret-service" # Use org.freedesktop.secrets as the secret management service
+# key_file   = ""               # Set path as keyfile (absolute path, file mode only - "" is the default value)

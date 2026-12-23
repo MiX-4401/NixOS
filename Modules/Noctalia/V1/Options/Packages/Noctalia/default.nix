@@ -27,7 +27,6 @@
 # session lock-and-suspend  suspend computer
 # session logout        logout user
 # sesion reboot-uefi    reboot to uefi
-#
 
 {
 
@@ -57,11 +56,6 @@
                 theme.mode = "dark";
                 theme.source = "bultin";
                 builtin = "Catppuccin";
-                
-                wallpaper = {
-                    enable = true;
-                    default.path = "./Wallpapers/${wallpaper}";
-                };
             };
         };
     };
