@@ -16,7 +16,7 @@
         wallpaper = config.core.system.misc.wallpaper.filename;   # Passthrough toplevel value of the wallpaper filename to home-manager's scope as a new variable
     };
        
-    home.users.${username} = {
+    home-manager.users.${username} = {
         home.username = "${username}";
         home.homeDirectory = "/home/${username}";
         home.stateVersion = "26.05";
