@@ -24,7 +24,7 @@
             ./Options/moduleBundle.nix
             {
                 # Copy wallpaper pictures to ~/Pictures/Wallpapers
-                home.file."Pictures/Wallpapers/" = {
+                home.file."/Pictures/Wallpapers/" = {
                     source = ./Wallpapers;
                     recursive = true;
                 };

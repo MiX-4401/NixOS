@@ -23,5 +23,5 @@
     # desktop.bundles.gaming.enable   = false; 
     # desktop.bundles.extra.enable    = false; 
     # desktop.bundles.social.enable   = false; 
-    desktop.bundles.troubleshooting.enable = false;
+    desktop.bundles.troubleshooting.enable = true;
 }
