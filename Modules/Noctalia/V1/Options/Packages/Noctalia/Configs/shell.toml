@@ -10,7 +10,7 @@ launch_apps_as_systemd_services = false # Launch applications as transient syste
 settings_show_advanced = true   # Show advanced settings in shell
 screen_time_enabled = true      # Record app usage and report in settings
 shared_gl_context = true        # Allow GPU rendering
-disable_mipmaps = false;        # Disable mipmaps rendering
+disable_mipmaps = false        # Disable mipmaps rendering
 font_family = "roboto-mono"     # Set font
 
 [shell.privacy]
