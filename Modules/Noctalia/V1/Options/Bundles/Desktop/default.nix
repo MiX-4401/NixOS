@@ -14,7 +14,6 @@
             gnome-weather
             gnome-disk-utility
             gnome-calendar
-            # showtime
             vlc
             inputs.psysonic-mediaplayer.packages.${pkgs.stdenv.hostPlatform.system}.default
         ];

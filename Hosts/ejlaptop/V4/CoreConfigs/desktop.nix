@@ -18,10 +18,10 @@
     desktop.packages.hyprland.scrollFactor = 0.7;
     
     # desktop.bundles options
-    # desktop.bundles.office.enable   = false; 
-    # desktop.bundles.desktop.enable  = false; 
-    # desktop.bundles.gaming.enable   = false; 
-    # desktop.bundles.extra.enable    = false; 
-    # desktop.bundles.social.enable   = false; 
+    desktop.bundles.office.enable   = false; 
+    desktop.bundles.desktop.enable  = true; 
+    desktop.bundles.gaming.enable   = false; 
+    desktop.bundles.extra.enable    = true; 
+    desktop.bundles.social.enable   = true; 
     desktop.bundles.troubleshooting.enable = true;
 }
