@@ -17,7 +17,7 @@ hl.bind("SUPER + SHIFT + Q", hl.dsp.window.kill())                              
 hl.bind("SUPER + F", hl.dsp.window.fullscreen())                                            -- Hyprland fullscreen focused window
 hl.bind("SUPER + V", hl.dsp.window.float())                                                 -- Hyprland float focused window
 hl.bind("SUPER + mouse:272", hl.dsp.window.drag(),   { mouse = true })                      -- Hyprland move focused window
-hl.bind("SUPER + SHIFT + mouse:272", l.dsp.window.resize(), { mouse = true })               -- Hyprland resize focused window
+hl.bind("SUPER + SHIFT + mouse:272", hl.dsp.window.resize(), { mouse = true })               -- Hyprland resize focused window
 hl.bind("SUPER + UP", hl.dsp.focus({ direction = "up" }))                                   -- Hyprland focus up
 hl.bind("SUPER + DOWN", hl.dsp.focus({ direction = "down" }))                               -- Hyprland focus down
 hl.bind("SUPER + LEFT", hl.dsp.focus({ direction = "left" }))                               -- Hyprland focus left
