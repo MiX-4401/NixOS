@@ -6,7 +6,7 @@ telemetry_enabled = false       # Disables startup ping to Noctalia developers
 external_ip_enabled = false     # Disables resolving public IP via Noctalia
 show_location = true            # Enable weather settings in shell
 launch_apps_as_systemd_services = false # Launch applications as transient systemd services
-launch_apps_custom_command      # Launch application in this wrapper (may be able to be used with bubblewrap - must look into this)
+# launch_apps_custom_command      # Launch application in this wrapper (may be able to be used with bubblewrap - must look into this)
 settings_show_advanced = true   # Show advanced settings in shell
 screen_time_enabled = true      # Record app usage and report in settings
 shared_gl_context = true        # Allow GPU rendering
