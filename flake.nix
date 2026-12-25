@@ -83,7 +83,7 @@
             hostname = "ejlaptop";
             username = "ejradford";
             system = system;
-            modules = [ ./Hosts/ejlaptop/V4/configuration.nix ];
+            modules = [ ./Hosts/ejlaptop/V4/configuration.nix inputs.disko];
             specialArgs = { };
         };
 

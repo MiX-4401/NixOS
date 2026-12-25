@@ -11,6 +11,7 @@
         
         # Host specific imports
         ./hardware-configuration.nix                # Import of hardware configurations and mount points 
+        ./OtherConfigs/disko-config.nix
     ];
 
     # Host specific software
