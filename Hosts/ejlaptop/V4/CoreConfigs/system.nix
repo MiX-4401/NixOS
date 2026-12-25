@@ -24,7 +24,7 @@
     # core.system.nixos options
     config.core.system.nixos.garbageCollection.enable = true;
     config.core.system.nixos.garbageCollection.period = "daily";
-    config.core.system.nixos.osVersion = "26.05";
+    config.core.system.nixos.osVersion = "26.11";
     config.core.system.nixos.hostname = "ejlaptop";
 }
 

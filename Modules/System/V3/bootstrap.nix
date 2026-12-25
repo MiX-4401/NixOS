@@ -14,13 +14,7 @@
     nix.settings.experimental-features = [ "nix-command" "flakes" ];
 
     environment.pathsToLink = [ "/share/applications" "/share/xdg-desktop-portal" ];
-    xdg.portal = {
-        enable = true;
-        extraPortals = with pkgs; [
-            xdg-desktop-portal-hyprland
-        ];
-    };
-
+    
     # Umask
     environment.extraInit = "umask 0077";
 
@@ -37,8 +31,6 @@
     # Services
     services = {
         upower.enable = true;
-        # displayManager.ly.enable = true;
-        # displayManager.ly.settings = { save = false; };
         power-profiles-daemon.enable = true;
     };
 
@@ -84,7 +76,6 @@
 
     # System packages
     environment.systemPackages = with pkgs; [
-        # ly              # TUI Display manager 
         nethogs         # Network interface usage monitor 
         ncdu            # Filesystem size viewer (like WizTree)
         brightnessctl   # Screen brightness controls 
@@ -100,9 +91,5 @@
         zsh.enable = true;      # CLI shell
         git.enable = true;      # CLI project manager
         nano.enable = true;     # Simple TUI text editor
-
-        hyprland.enable = true; # GUI Desktop environment  
-        hyprland.withUWSM = true;       
-        hyprland.xwayland.enable = true; 
     };
 }

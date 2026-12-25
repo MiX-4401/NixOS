@@ -2,7 +2,7 @@
 
 {
     imports = [
-        ./DefaultApplications
+        ./DefaultAssociations
         ./Shell
         ./Cursor
     ];

@@ -1,8 +1,8 @@
 -- Shell functions
-hl.bind("SUPER + L", hl.dsp.exec_cmd("noctalia msg lock"))                                  -- Lock computer
-hl.bind("SUPER + M", hl.dsp.exec_cmd("noctalia msg logout"))                                -- Logout computer
-hl.bind("SUPER + SHIFT + L + S", hl.dsp.exec_cmd("noctalia msg reboot-uefi"))               -- Logout and suspend
-hl.bind("SUPER + SHIFT + L + M", hl.dsp.exec_cmd("noctalia msg reboot-uefi"))               -- Reboot to UEFI settings
+hl.bind("SUPER + L", hl.dsp.exec_cmd("noctalia msg session lock"))                          -- Lock computer
+hl.bind("SUPER + M", hl.dsp.exec_cmd("noctalia msg session logout"))                        -- Logout computer
+hl.bind("SUPER + SHIFT + L + S", hl.dsp.exec_cmd("noctalia msg session lock-and-suspend"))  -- Logout and suspend
+hl.bind("SUPER + SHIFT + L + M", hl.dsp.exec_cmd("noctalia msg session reboot-uefi"))       -- Reboot to UEFI settings
 hl.bind("SUPER + S", hl.dsp.exec_cmd("noctalia msg screenshot-region"))                     -- Screenshot region
 hl.bind("SUPER + SHIFT + S", hl.dsp.exec_cmd("noctalia msg screenshot-fullscreen"))         -- Screenshot fullscreen
 hl.bind("SUPER + SHIFT + S + A", hl.dsp.exec_cmd("noctalia msg screenshot-annotate"))       -- Screenshot with annotation

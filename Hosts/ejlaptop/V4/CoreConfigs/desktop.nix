@@ -22,6 +22,6 @@
     desktop.bundles.desktop.enable  = true; 
     desktop.bundles.gaming.enable   = false; 
     desktop.bundles.extra.enable    = true; 
-    desktop.bundles.social.enable   = true; 
+    desktop.bundles.social.enable   = false; 
     desktop.bundles.troubleshooting.enable = true;
 }

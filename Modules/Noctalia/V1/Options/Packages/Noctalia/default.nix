@@ -1,13 +1,5 @@
 { inputs, wallpaper, ... }: 
 
-# options = {
-#         # desktop.packages.noctalia.examplesetting = lib.mkOption {
-#         #     type = lib.types.float;
-#         #     default = -1.0;
-#         #     description = "example";
-#         # };
-#     };
-
 {
     imports = [
         inputs.noctalia.homeModules.default
