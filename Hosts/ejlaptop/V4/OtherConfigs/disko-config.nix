@@ -47,7 +47,7 @@
                     };
                     subvolumes."/swap" = {
                         mountpoint = "/.swapvol";
-                        swap.swapfile.size = "9.6 GB";  # 120% of the total RAM in the device (8GB)
+                        swap.swapfile.size = "10G";  # 120% of the total RAM in the device (8GB)
                     };
                     subvolumes."/nix" = {
                         mountpoint = "/nix";
