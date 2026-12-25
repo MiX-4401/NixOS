@@ -15,7 +15,7 @@
             gnome-disk-utility
             gnome-calendar
             vlc
-            inputs.psysonic-mediaplayer.packages.${pkgs.stdenv.hostPlatform.system}.default
+            # inputs.psysonic-mediaplayer.packages.${pkgs.stdenv.hostPlatform.system}.default
         ];
     };
 }
